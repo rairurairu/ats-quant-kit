@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ats-quant-kit"
+version = "0.1.0"
+description = "Deterministic quantitative research gatekeeper with swappable AI agent CLI components (WorkSwarm, Copilot, Codex, Claude)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+quant = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.14",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.5",
+    "arch>=7.0",
+    "ml4t-diagnostic==0.2.1",
+    "skfolio==1.15.7",
+]
+market = ["yfinance>=1.8,<2"]
+
+[project.scripts]
+ats-quant = "ats_kit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ats_kit*"]

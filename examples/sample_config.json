@@ -1,0 +1,10 @@
+{
+  "initial_cash": "10000",
+  "currency": "HKD",
+  "fee_bps": "10",
+  "slippage_bps": "5",
+  "max_allocation": "0.95",
+  "lot_size": 1,
+  "lookback": 1,
+  "strategy": "momentum"
+}
